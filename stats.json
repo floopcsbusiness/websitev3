@@ -1,38 +1,38 @@
 {
-  "updated": "2026-12-18T16:37:40+00:00",
+  "updated": "2026-12-19T15:42:57+00:00",
   "platforms": {
     "youtube": {
       "followers": 320,
-      "recent_views": 126171,
-      "recent_interactions": 1627,
+      "recent_views": 126407,
+      "recent_interactions": 1630,
       "engagement_rate": 1.29,
       "posts_counted": 11,
       "stale": false,
-      "fetched": "2026-12-18T16:37:40+00:00"
+      "fetched": "2026-12-19T15:42:57+00:00"
     },
     "instagram": {
-      "followers": 983,
-      "recent_views": 184251,
-      "recent_interactions": 10069,
-      "engagement_rate": 5.46,
+      "followers": 984,
+      "recent_views": 184675,
+      "recent_interactions": 10103,
+      "engagement_rate": 5.47,
       "posts_counted": 20,
       "stale": false,
-      "fetched": "2026-12-18T16:37:40+00:00"
+      "fetched": "2026-12-19T15:42:57+00:00"
     },
     "tiktok": {
-      "followers": 6829,
-      "recent_views": 156967,
-      "recent_interactions": 17289,
-      "engagement_rate": 11.01,
+      "followers": 6834,
+      "recent_views": 159144,
+      "recent_interactions": 17467,
+      "engagement_rate": 10.98,
       "posts_counted": 20,
       "stale": false,
-      "fetched": "2026-12-18T16:37:40+00:00"
+      "fetched": "2026-12-19T15:42:57+00:00"
     }
   },
   "totals": {
-    "followers": 8132,
-    "recent_views": 467389,
-    "engagement_rate": 6.2
+    "followers": 8138,
+    "recent_views": 470226,
+    "engagement_rate": 6.21
   },
   "history": [
     {
@@ -340,6 +340,12 @@
       "followers": 8132,
       "recent_views": 467389,
       "engagement_rate": 6.2
+    },
+    {
+      "date": "2026-12-19",
+      "followers": 8138,
+      "recent_views": 470226,
+      "engagement_rate": 6.21
     }
   ]
 }
